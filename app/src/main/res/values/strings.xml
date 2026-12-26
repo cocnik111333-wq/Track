@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DailyCheck</string>
+    <string name="widget_name">DailyCheck Tasks</string>
+    <string name="widget_description">Check off your daily tasks directly from your home screen without opening the app.</string>
+    <string name="widget_empty">All clear! Tap + in DailyCheck to add tasks.</string>
+</resources>
